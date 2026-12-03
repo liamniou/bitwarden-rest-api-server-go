@@ -1,6 +1,8 @@
 version: 2
 updates:
   - package-ecosystem: gomod
+    assignees:
+      - "liamniou"
     directory: /
     schedule:
       interval: weekly
@@ -10,6 +12,8 @@ updates:
           - "*"
 
   - package-ecosystem: docker
+    assignees:
+      - "liamniou"
     directory: /
     schedule:
       interval: weekly
@@ -19,6 +23,8 @@ updates:
           - "*"
 
   - package-ecosystem: docker-compose
+    assignees:
+      - "liamniou"
     directory: /
     schedule:
       interval: weekly
@@ -28,6 +34,8 @@ updates:
           - "*"
 
   - package-ecosystem: github-actions
+    assignees:
+      - "liamniou"
     directory: /
     schedule:
       interval: weekly
